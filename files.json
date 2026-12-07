@@ -9,6 +9,14 @@
   },
   {
     "category": "FRS",
+    "name": "FRS DEC",
+    "filename": "FRS DEC.pdf",
+    "url": "https://raw.githubusercontent.com/hawkinslibrary/hawkins-document-library/main/FRS/FRS%20DEC.pdf",
+    "htmlUrl": "https://github.com/hawkinslibrary/hawkins-document-library/blob/main/FRS/FRS%20DEC.pdf",
+    "type": "pdf"
+  },
+  {
+    "category": "FRS",
     "name": "FRS DISP SEP",
     "filename": "FRS DISP SEP.pdf",
     "url": "https://raw.githubusercontent.com/hawkinslibrary/hawkins-document-library/main/FRS/FRS%20DISP%20SEP.pdf",
