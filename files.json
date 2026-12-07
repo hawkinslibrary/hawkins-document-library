@@ -41,6 +41,14 @@
   },
   {
     "category": "HAS",
+    "name": "HAS DEC",
+    "filename": "HAS DEC.pdf",
+    "url": "https://raw.githubusercontent.com/hawkinslibrary/hawkins-document-library/main/HAS/HAS%20DEC.pdf",
+    "htmlUrl": "https://github.com/hawkinslibrary/hawkins-document-library/blob/main/HAS/HAS%20DEC.pdf",
+    "type": "pdf"
+  },
+  {
+    "category": "HAS",
     "name": "HAS DISP SEP",
     "filename": "HAS DISP SEP.pdf",
     "url": "https://raw.githubusercontent.com/hawkinslibrary/hawkins-document-library/main/HAS/HAS%20DISP%20SEP.pdf",
