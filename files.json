@@ -57,6 +57,14 @@
   },
   {
     "category": "HAW",
+    "name": "HAW DEC",
+    "filename": "HAW DEC.pdf",
+    "url": "https://raw.githubusercontent.com/hawkinslibrary/hawkins-document-library/main/HAW/HAW%20DEC.pdf",
+    "htmlUrl": "https://github.com/hawkinslibrary/hawkins-document-library/blob/main/HAW/HAW%20DEC.pdf",
+    "type": "pdf"
+  },
+  {
+    "category": "HAW",
     "name": "HAW DISP SEP",
     "filename": "HAW DISP SEP.pdf",
     "url": "https://raw.githubusercontent.com/hawkinslibrary/hawkins-document-library/main/HAW/HAW%20DISP%20SEP.pdf",
