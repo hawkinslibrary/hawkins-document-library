@@ -113,6 +113,14 @@
   },
   {
     "category": "HAR",
+    "name": "HAR DISP DEC",
+    "filename": "HAR DISP DEC.pdf",
+    "url": "https://raw.githubusercontent.com/hawkinslibrary/hawkins-document-library/main/HAR/HAR%20DISP%20DEC.pdf",
+    "htmlUrl": "https://github.com/hawkinslibrary/hawkins-document-library/blob/main/HAR/HAR%20DISP%20DEC.pdf",
+    "type": "pdf"
+  },
+  {
+    "category": "HAR",
     "name": "HAR DISP SEP",
     "filename": "HAR DISP SEP.pdf",
     "url": "https://raw.githubusercontent.com/hawkinslibrary/hawkins-document-library/main/HAR/HAR%20DISP%20SEP.pdf",
