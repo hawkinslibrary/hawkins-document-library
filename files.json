@@ -16,6 +16,14 @@
     "type": "pdf"
   },
   {
+    "category": "MAS",
+    "name": "MAS DISP",
+    "filename": "MAS DISP.pdf",
+    "url": "https://raw.githubusercontent.com/hawkinslibrary/hawkins-document-library/main/MAS/MAS%20DISP.pdf",
+    "htmlUrl": "https://github.com/hawkinslibrary/hawkins-document-library/blob/main/MAS/MAS%20DISP.pdf",
+    "type": "pdf"
+  },
+  {
     "category": "FRS",
     "name": "FRS DEC",
     "filename": "FRS DEC.pdf",
